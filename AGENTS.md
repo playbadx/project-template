@@ -7,7 +7,8 @@
 1. 以用户指定的项目目录为准，不假定当前工作目录就是项目根目录。
 2. 读取 [`README.md`](README.md)、[`PROJECT_MASTER.md`](PROJECT_MASTER.md)、[`STATUS.md`](STATUS.md)，了解项目身份、目录结构与当前状态。
 3. 检查 [`tasks/tasks.json`](tasks/tasks.json) 的活动任务；已启用 Git 时检查版本状态。
-4. **接管已有项目或恢复未完成任务时**，按 `STATUS.md` 的恢复入口读取 [`memory/handoff.md`](memory/handoff.md)；需要决策背景时查 [`memory/project-memory.md`](memory/project-memory.md)。全新项目无历史，跳过此步。
+4. **接管已有项目或恢复未完成任务时**，按 `STATUS.md` 的恢复入口读取 [`memory/handoff.md`](memory/handoff.md)；需要决策背景时查 [`memory/project-memory.md`](memory/project-memory.md)。
+   **全新项目的判据**：`STATUS.md` 顶部状态仍为「未启动」，且 `tasks/tasks.json` 的 `tasks` 数组为空。两个条件同时满足即视为全新项目，跳过本步；任一不满足，按接管处理。
 5. 其余规则按当前操作查阅下表。
 
 ## 规则导航
@@ -20,7 +21,7 @@
 | 命名文件与模块 | [`docs/rules/naming-policy.md`](docs/rules/naming-policy.md) |
 | 验证到什么程度、结果怎么记 | [`docs/rules/validation-rules.md`](docs/rules/validation-rules.md) |
 | 收口前自检 | [`completion-checklist.md`](docs/rules/completion-checklist.md) |
-| 多 Agent 同时改同一处 | [`docs/rules/collaboration-policy.md`](docs/rules/collaboration-policy.md) |
+| 多 Agent同时改同一处 | [`docs/rules/collaboration-policy.md`](docs/rules/collaboration-policy.md) |
 | 跨项目边界操作 | [`docs/rules/project-boundary-policy.md`](docs/rules/project-boundary-policy.md) |
 | 工具能力不足时如何处理 | [`docs/rules/agent-compatibility-policy.md`](docs/rules/agent-compatibility-policy.md) |
 
@@ -31,7 +32,7 @@
 冲突时按此优先级，从高到低：
 
 1. 用户当前明确授权与要求
-2. 已生效的通用 Agent 行为规范
+2. 所在工具或平台自带的系统级安全规则——**只限制安全边界，不改变项目业务规则**
 3. 本项目专属规则与权威业务文档（`docs/rules/` 与 `docs/` 各目录）
 4. 工具专属适配文件（如 `CLAUDE.md`）
 
@@ -40,8 +41,8 @@
 ## 工作区约定
 
 - 所有 Agent 共享同一个项目与同一份权威事实源，不创建按 Agent 命名的项目副本。
-- Agent 可共用同一工作目录，也可各自使用 Git worktree；并行修改代码时优先用 worktree，未使用 Git 时通过任务分工避免冲突。
-- 项目内能控制存放位置的临时产物，**优先**放入 `run/<agent>/<task-id>/`，约定见 [`run/README.md`](run/README.md)；简单任务不强制创建运行目录，工具自带的缓存位置不必改造。
+- **使用 Git 的项目**：并行修改代码时各 Agent 必须使用独立的 Git worktree。**未使用 Git 的项目**：在任务台账中声明每个任务占用的文件，同一文件同一时间只允许一个 Agent 修改。
+- 任务不产生任何临时文件时，不创建 `run/<agent>/<task-id>/`；**一旦产生临时文件，必须创建该目录并放入其中**。能控制存放位置的临时产物必须放入运行区；工具自带的缓存位置除外，不必改造。约定见 [`run/README.md`](run/README.md)。
 - 持久运行服务的日志、数据库与恢复状态按实际部署架构管理，不属于 Agent 临时运行区。
 
 ## 交付
