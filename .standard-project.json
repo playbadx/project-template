@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "1.5.1",
+  "version": "1.5.2",
   "name": "project-template",
   "description": "通用项目治理模板：标准目录结构、目录说明、内置文档模板与协作规范。只含文档，不含脚本、CI 或自动化程序。",
   "instantiate_note": "实例化时只排除 .git/，新项目自行初始化版本库。version 记录来源模板版本，不要用它判断项目当前版本。"

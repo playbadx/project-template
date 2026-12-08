@@ -7,7 +7,8 @@
 1. 以用户指定的项目目录为准，不假定当前工作目录就是项目根目录。
 2. 读取 [`README.md`](README.md)、[`PROJECT_MASTER.md`](PROJECT_MASTER.md)、[`STATUS.md`](STATUS.md)，了解项目身份、目录结构与当前状态。
 3. 检查 [`tasks/tasks.json`](tasks/tasks.json) 的活动任务；已启用 Git 时检查版本状态。
-4. 其余规则按当前操作查阅下表。
+4. **接管已有项目或恢复未完成任务时**，按 `STATUS.md` 的恢复入口读取 [`memory/handoff.md`](memory/handoff.md)；需要决策背景时查 [`memory/project-memory.md`](memory/project-memory.md)。全新项目无历史，跳过此步。
+5. 其余规则按当前操作查阅下表。
 
 ## 规则导航
 
@@ -40,7 +41,7 @@
 
 - 所有 Agent 共享同一个项目与同一份权威事实源，不创建按 Agent 命名的项目副本。
 - Agent 可共用同一工作目录，也可各自使用 Git worktree；并行修改代码时优先用 worktree，未使用 Git 时通过任务分工避免冲突。
-- 项目内产生的临时文件放 `run/<agent>/<task-id>/`，约定见 [`run/README.md`](run/README.md)；简单任务不强制创建运行目录。
+- 项目内能控制存放位置的临时产物，**优先**放入 `run/<agent>/<task-id>/`，约定见 [`run/README.md`](run/README.md)；简单任务不强制创建运行目录，工具自带的缓存位置不必改造。
 - 持久运行服务的日志、数据库与恢复状态按实际部署架构管理，不属于 Agent 临时运行区。
 
 ## 交付
