@@ -33,14 +33,14 @@
 
 ## 何时读取
 
+启动与恢复时的读取顺序**以 [AGENTS.md](../AGENTS.md) 的启动步骤为准**，本文件不另定顺序。简要提示：
+
 | 场景 | 读取 |
 |---|---|
-| 接管已有项目或恢复未完成任务 | 先读 `handoff.md`，再按其中引用读 `STATUS.md` 与任务台账 |
+| 接管已有项目或恢复未完成任务 | 按 `AGENTS.md` 启动步骤，经 `STATUS.md` 的恢复入口读 `handoff.md` |
 | 需要了解某个决策的背景，或遇到不熟悉的项目背景 | 查 `project-memory.md` |
 | `handoff.md` 指向 `next-session/` 的补充材料 | 按需读取对应文件 |
 | 全新项目、无历史 | 无需读取 |
-
-`handoff.md` 的恢复入口由 `STATUS.md` 指向，见 [AGENTS.md](../AGENTS.md) 的启动步骤。
 
 ## 维护要求
 

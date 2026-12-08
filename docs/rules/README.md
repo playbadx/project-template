@@ -4,7 +4,7 @@
 
 **本目录属于标准项目结构，内容为空不代表无用，请勿删除。**目录定位与存放边界以 [storage-rules.md](storage-rules.md) 为准。
 
-本 README 只作索引与加载导航，不承载规则正文。模块专用规则可置 `docs/rules/NN-module-slug/`，由同名索引引用。
+本 README 只作索引与加载导航，不承载规则正文。模块专用规则的存放位置见 [storage-rules.md](storage-rules.md)。
 
 ## 按场景加载（常用）
 
