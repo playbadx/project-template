@@ -14,7 +14,7 @@
 | 判断任务要不要登记台账 | [project-flow-policy.md](project-flow-policy.md)（三类工作分档） |
 | 留存用户原始需求 | [original-requirements-truth-policy.md](original-requirements-truth-policy.md) |
 | 命名文件、模块、ADR | [naming-policy.md](naming-policy.md) |
-| 验证做到什么程度 | [validation-rules.md](validation-rules.md)、[validation-matrices.md](validation-matrices.md) |
+| 验证做到什么程度 | [validation-rules.md](validation-rules.md) |
 | 收口前自检 | [completion-checklist.md](completion-checklist.md) |
 | 多个 Agent 同时改同一处 | [collaboration-policy.md](collaboration-policy.md) |
 | 跨项目边界操作 | [project-boundary-policy.md](project-boundary-policy.md) |
@@ -31,8 +31,7 @@
 - [naming-policy.md](naming-policy.md) —— 文件、模块、ADR 命名
 
 **验证与交付**
-- [validation-rules.md](validation-rules.md) —— 验证原则与证据要求
-- [validation-matrices.md](validation-matrices.md) —— 各类变更的验证矩阵
+- [validation-rules.md](validation-rules.md) —— 四种结果状态、风险分级、证据唯一性
 - [bugfix-validation-policy.md](bugfix-validation-policy.md) —— 缺陷修复的验证要求
 - [acceptance-policy.md](acceptance-policy.md) —— 验收判定标准
 - [completion-checklist.md](completion-checklist.md) —— 完成前的自检清单

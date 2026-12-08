@@ -3,6 +3,9 @@
 /run/*
 !/run/README.md
 
+# 可选对话归档（见 docs/rules/conversation-history-policy.md）：不提交，保留期限由项目定义。
+/history/
+
 .cache/
 *.log
 .DS_Store
