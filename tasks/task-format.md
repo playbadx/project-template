@@ -14,7 +14,8 @@
 | `type` | 是 | `routine`（常规）或 `major`（重大），对应 [project-flow-policy.md](../docs/rules/project-flow-policy.md) 的分档；轻量任务不建条目 |
 | `requirement_id` | 重大任务必填 | 需求来源编号，见下方「需求来源」 |
 | `depends_on` | 否 | 依赖的任务编号数组；被依赖任务未完成时本任务不应开始 |
-| `related_files` | 否 | 项目相对路径数组 |
+| `related_files` | 否 | 项目相对路径数组。表示与任务**相关**的文件，**不代表独占修改权**——多个任务可以同时关联同一份文件 |
+| `claimed_files` | 否 | 项目相对路径数组。任务**独占修改**的文件，仅用于未使用 Git 时的并行协调：同一文件同一时间只能被一个任务声明。任务结束或取消后释放。占用规则见 [collaboration-policy.md](../docs/rules/collaboration-policy.md) |
 | `acceptance` | 是 | 验收条件数组，须可观察、可验证 |
 | `result_refs` | `completed` 时必填 | 结果索引：指向正式成果与验证证据的位置，不复制内容 |
 | `validation` | `completed` 时必填 | 实际执行的验证方法与结果（PASS / FAIL / N/A / 未验证），见 [validation-rules.md](../docs/rules/validation-rules.md) |
