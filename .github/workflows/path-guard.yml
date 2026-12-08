@@ -1,0 +1,16 @@
+name: path-guard
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check-paths:
+    name: 检查绝对路径
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 运行路径守卫
+        run: bash .github/check-paths.sh .

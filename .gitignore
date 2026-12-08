@@ -1,0 +1,11 @@
+# Agent runtime data is local to this project and excluded from Git.
+# run/ 只入库 run/README.md 说明文件；各运行区 run/<agent>/ 及其内部文件一律忽略。
+/run/*
+!/run/README.md
+
+.cache/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
