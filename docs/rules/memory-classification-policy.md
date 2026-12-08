@@ -1,5 +1,7 @@
 # 记忆分层
 
+本文件是记忆分类的唯一正文。各目录的定位见 [storage-rules.md](storage-rules.md)，本文件不重复。
+
 规则放 `docs/rules/`，产品需求放 `PRD.md` 及 `docs/02-prd/`，技术契约放 `SPEC.md` 及 `docs/04-spec/`，活动任务放 `tasks/tasks.json`。稳定背景和可复用经验放 `memory/project-memory.md`，恢复步骤放 `memory/handoff.md`。
 
 ## 文件边界
