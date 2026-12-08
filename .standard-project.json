@@ -7,7 +7,7 @@
     "CLAUDE.md": "673178f17688113a8738b8253cb8ce771c0680e76d929aea3a7daaef5d84b751",
     "PRD.md": "e7d7fed121605d12db3831611e48f4e6df802524b739ae72fe0c62b5a5dc66b2",
     "PROJECT_MASTER.md": "5965a0b72a77815f6f3801cb267f5c19ab57249addab14cdfb07b0856fdab29e",
-    "README.md": "42cc2198b2570af3fbb8fd32673ff747c83ca7e44b40cc911dea569686b35cf1",
+    "README.md": "d8efe4510e36ba5afe70afa8d32f1dce59195cc43872a0ad716a42c865bb0749",
     "SPEC.md": "889f30b8aadfea74960604b075c01b8754213a03385f9298c2dc63169bf01e3c",
     "STATUS.md": "a035cf21a758da3830961e56369475c3900be9ae684e510f2009fe4d87d5cb29",
     "archive/README.md": "64fd2988326678d6380fc3e61977f66d1873a6ffd97e6582ab04ea6028c8a814",
@@ -119,6 +119,11 @@
       "1.4.0",
       "1.4.1"
     ],
-    "instantiate_note": "实例化后保留 version 记录来源模板版本，便于日后核对模板升级；不要用它判断项目当前版本。"
+    "instantiate_note": "实例化时排除 .github/、.path-guard-ignore 与 .git/：前两者是本模板仓库的 CI 配置，不随模板复制到新项目；version 字段保留以记录来源模板版本，不要用它判断项目当前版本。",
+    "instantiate_exclude": [
+      ".github/",
+      ".path-guard-ignore",
+      ".git/"
+    ]
   }
 }

@@ -44,6 +44,16 @@
 
 一级目录定位详见 [docs/rules/storage-rules.md](docs/rules/storage-rules.md)；每个目录下另有 `README.md` 说明自身职责。**目录为空不代表无用，请勿删除。**
 
+## 实例化
+
+复制到目标项目目录时，**排除以下三项**（它们属于模板仓库自身，不随项目走）：
+
+- `.github/` —— 本模板的 CI 配置（路径守卫、自测、结构校验）
+- `.path-guard-ignore` —— 模板仓库的路径豁免清单
+- `.git/` —— 模板仓库的历史
+
+实例化后须替换身份信息：`README.md` 标题与首段、`PROJECT_MASTER.md`、`STATUS.md`、`PRD.md`、`SPEC.md`，并清空 `tasks/tasks.json` 的活动任务。`.standard-project.json` 的 `version` 保留以记录来源模板版本。
+
 ## 目录定位速查
 
 | 目录 | 放什么 | 不放什么 |
