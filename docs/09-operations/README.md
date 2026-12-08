@@ -8,10 +8,10 @@
 
 ## 分类
 
-- [runbooks/](runbooks/)：runbooks。
-- [monitoring/](monitoring/)：monitoring。
-- [incidents/](incidents/)：incidents。
-- [daily-ops/](daily-ops/)：daily-ops。
+- [runbooks/](runbooks/)：常见操作与故障的标准处置步骤。
+- [monitoring/](monitoring/)：指标定义、告警规则与观测方式。
+- [incidents/](incidents/)：故障发生经过、处置动作与复盘结论。
+- [daily-ops/](daily-ops/)：例行检查、巡检与日常维护记录。
 - [backup-restore/](backup-restore/)：backup-restore。
 
 ## 当前内容索引

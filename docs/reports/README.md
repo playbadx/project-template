@@ -8,11 +8,11 @@
 
 ## 分类
 
-- [validations/](validations/)：validations。
-- [audits/](audits/)：audits。
-- [migrations/](migrations/)：migrations。
-- [reviews/](reviews/)：reviews。
-- [pending-cleanup/](pending-cleanup/)：pending-cleanup。
+- [validations/](validations/)：证明结论成立的实测数据与复现步骤。
+- [audits/](audits/)：合规或安全审计的过程、发现与结论。
+- [migrations/](migrations/)：数据或系统迁移的方案、执行记录与结果核对。
+- [reviews/](reviews/)：对方案或计划的评审意见、结论与采纳情况。
+- [pending-cleanup/](pending-cleanup/)：已识别但尚未处理的遗留问题，记录原因与计划处理时间。
 
 ## 当前内容索引
 

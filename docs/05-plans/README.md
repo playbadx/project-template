@@ -8,8 +8,8 @@
 
 ## 分类
 
-- [plans/](plans/)：plans。
-- [reviews/](reviews/)：reviews。
+- [plans/](plans/)：按计划拆分出的分阶段执行方案；正式批准后作为执行依据。
+- [reviews/](reviews/)：对方案或计划的评审意见、结论与采纳情况。
 
 ## 当前内容索引
 

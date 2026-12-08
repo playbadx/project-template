@@ -8,11 +8,11 @@
 
 ## 分类
 
-- [architecture/](architecture/)：architecture。
-- [architecture/system/](architecture/system/)：system。
-- [architecture/modules/](architecture/modules/)：modules。
-- [ui/](ui/)：ui。
-- [ux/](ux/)：ux。
+- [architecture/](architecture/)：系统整体分层、模块划分与关键取舍。
+- [architecture/system/](architecture/system/)：跨模块的整体结构、运行视图与部署形态。
+- [architecture/modules/](architecture/modules/)：单个模块的内部结构、职责边界与对外接口。
+- [ui/](ui/)：界面设计：页面结构、组件与视觉规范。
+- [ux/](ux/)：交互设计：操作流程、状态流转与反馈。
 
 ## 当前内容索引
 

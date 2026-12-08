@@ -8,9 +8,9 @@
 
 ## 分类
 
-- [checklists/](checklists/)：checklists。
-- [reports/](reports/)：reports。
-- [signoffs/](signoffs/)：signoffs。
+- [checklists/](checklists/)：逐项核对交付是否达标的检查表。
+- [reports/](reports/)：本次执行的实际结果、通过或失败记录与缺陷明细。
+- [signoffs/](signoffs/)：确认通过的正式签署记录与责任人。
 
 ## 当前内容索引
 

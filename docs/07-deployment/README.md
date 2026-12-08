@@ -8,9 +8,9 @@
 
 ## 分类
 
-- [configs/](configs/)：configs。
-- [playbooks/](playbooks/)：playbooks。
-- [rollback/](rollback/)：rollback。
+- [configs/](configs/)：各环境的参数与配置说明，不含真实凭据。
+- [playbooks/](playbooks/)：按步骤执行的发布、上线与变更操作手册。
+- [rollback/](rollback/)：变更失败时的撤回步骤、判定条件与验证点。
 
 ## 当前内容索引
 

@@ -8,9 +8,9 @@
 
 ## 分类
 
-- [intake/](intake/)：intake。
-- [interviews/](interviews/)：interviews。
-- [analysis/](analysis/)：analysis。
+- [intake/](intake/)：用户原始需求原文，需求的唯一出处。
+- [interviews/](interviews/)：与用户或相关方的问答记录与澄清结论。
+- [analysis/](analysis/)：对原始需求做拆解、范围界定与可行性判断。
 
 ## 当前内容索引
 

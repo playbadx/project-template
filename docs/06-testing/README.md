@@ -8,10 +8,10 @@
 
 ## 分类
 
-- [plans/](plans/)：plans。
-- [cases/](cases/)：cases。
-- [fixtures/](fixtures/)：fixtures。
-- [reports/](reports/)：reports。
+- [plans/](plans/)：按计划拆分出的分阶段执行方案；正式批准后作为执行依据。
+- [cases/](cases/)：可逐条执行的验证条目，含前置条件、步骤与预期结果。
+- [fixtures/](fixtures/)：用例依赖的固定输入数据与模拟对象，可重复使用。
+- [reports/](reports/)：本次执行的实际结果、通过或失败记录与缺陷明细。
 
 ## 当前内容索引
 
