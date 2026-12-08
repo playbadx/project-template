@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "1.5.6",
+  "version": "1.5.7",
   "name": "project-template",
   "description": "通用项目治理模板：标准目录结构、目录说明、内置文档模板与协作规范。只含文档，不含脚本、CI 或自动化程序。",
   "instantiate_note": "以下面向在模板仓库内操作的人或 Agent：新建空目录时复制全部内容、只排除 .git/，新项目自行初始化版本库；目标目录已有文件时不要整体复制，按仓库 TEMPLATE-GUIDE.md 的「已有项目接入」逐项比对，不覆盖现有文件。version 记录来源模板版本；各版本的变更说明见仓库 Releases 页面，仓库内不放发行记录。"

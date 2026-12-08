@@ -20,7 +20,7 @@
 | `result_refs` | `completed` 时必填 | 结果索引：指向正式成果与验证证据的位置，不复制内容 |
 | `validation` | `completed` 时必填 | 实际执行的验证方法与结果（PASS / FAIL / N/A / 未验证），见 [validation-rules.md](../docs/rules/validation-rules.md) |
 | `created_at` / `updated_at` | 是 | 含时区的 ISO 8601 时间 |
-| `next_action` | 否 | 下一步；阻塞时说明原因及恢复条件 |
+| `next_action` | 否 | 下一步；阻塞时说明原因及恢复条件。**任务中断后需要恢复时，本字段同时写恢复信息：接着读什么、从哪一步继续**——接手 Agent 无 handoff 时靠它恢复 |
 
 ## 需求来源
 
