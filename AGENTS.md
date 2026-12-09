@@ -8,7 +8,7 @@
 2. 读取 [`README.md`](README.md)、[`PROJECT_MASTER.md`](PROJECT_MASTER.md)、[`STATUS.md`](STATUS.md)，了解项目身份、目录结构与当前状态。**标准路径的默认位置如下；`PROJECT_MASTER.md`「目录采用情况」里登记了其他位置的，以登记的为准**，不因默认位置不存在就另建一套。
 3. 检查 [`tasks/tasks.json`](tasks/tasks.json) 的活动任务；已启用 Git 时检查版本状态。
 4. **接管已有项目或恢复未完成任务时**，按 `STATUS.md` 的恢复入口读取 [`memory/handoff.md`](memory/handoff.md)；需要决策背景时查 [`memory/project-memory.md`](memory/project-memory.md)。
-   **全新项目的判据**：`STATUS.md` 顶部状态仍为「未启动」，且 `tasks/tasks.json` 的 `tasks` 数组为空。两个条件同时满足才视为全新项目，跳过本步。
+   **全新项目的判据**：`STATUS.md` 顶部状态仍为「未启动」，且 `tasks/tasks.json` 的 `tasks` 数组为空。两个条件同时满足才视为全新项目，跳过本步。顶部状态由**首次执行项目任务**的会话改为实际阶段（实例化与只读查看不算启动）；任务全部结案后台账会再次为空，但状态已非「未启动」，不满足判据，仍按有历史处理。
    **例外——接入模板的已有项目一律按接管处理**：这些文件是接入时从模板带入的空白状态，不代表项目没有历史。此时读项目原有的交接与背景材料，它们的位置见 `PROJECT_MASTER.md`「目录采用情况」。
 5. 其余规则按当前操作查阅下表。
 
