@@ -11,6 +11,7 @@
 | 要做的事 | 规则 |
 |---|---|
 | 判断文件放哪个目录 | [storage-rules.md](storage-rules.md)（目录定位唯一权威正文） |
+| 判断非软件项目要不要保留完整结构 | [storage-rules.md](storage-rules.md#项目类型与治理结构)（项目类型与治理结构） |
 | 判断任务要不要登记台账 | [project-flow-policy.md](project-flow-policy.md)（三类工作分档） |
 | 留存用户原始需求 | [original-requirements-truth-policy.md](original-requirements-truth-policy.md) |
 | 命名文件、模块、ADR | [naming-policy.md](naming-policy.md) |
@@ -27,7 +28,7 @@
 - [original-requirements-truth-policy.md](original-requirements-truth-policy.md) —— 原始需求唯一来源与追加规则
 
 **目录与命名**
-- [storage-rules.md](storage-rules.md) —— 一级目录定位、内容归属、路径与环境适配
+- [storage-rules.md](storage-rules.md) —— 项目类型与治理结构、一级目录定位、内容归属、路径与环境适配
 - [naming-policy.md](naming-policy.md) —— 文件、模块、ADR 命名
 
 **验证与交付**
